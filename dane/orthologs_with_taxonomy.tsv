@@ -1,0 +1,880 @@
+NCBI GeneID	Taxonomic ID	Taxonomic Name	Common Name	Gene Type	Gene Group Identifier	Gene Group Method	class	order	family
+101703701	10181	Heterocephalus glaber	naked mole-rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Bathyergidae
+101101356	9685	Felis catus	domestic cat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+101355952	127582	Trichechus manatus latirostris	Florida manatee	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Sirenia	Trichechidae
+116085075	35658	Mastomys coucha	southern multimammate mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+132070258	2857394	Ammospiza nelsoni		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+134013682	29151	Osmerus eperlanus	European smelt	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osmeriformes	Osmeridae
+120395436	260615	Mauremys reevesii	Reeves's turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Geoemydidae
+130116272	2546036	Lampris incognitus	smalleye Pacific opah	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Lampriformes	Lampridae
+103527582	9244	Calypte anna	Anna's hummingbird	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Apodiformes	Trochilidae
+115135821	8023	Oncorhynchus nerka	sockeye salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+123024270	61221	Varanus komodoensis	Komodo dragon	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Varanidae
+106489167	2696672	Apteryx mantelli	North Island brown kiwi	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Apterygiformes	Apterygidae
+120583848	143291	Pteropus medius	Indian flying fox	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Pteropodidae
+310632702	103942	Vipera ursinii		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Viperidae
+102499507	246437	Tupaia belangeri chinensis	Chinese tree shrew	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Scandentia	Tupaiidae
+136053229	9017	Cyrtonyx montezumae	Montezuma quail	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Odontophoridae
+139212764	3127111	Pempheris klunzingeri		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Acropomatiformes	Pempheridae
+143112535	34774	Alosa pseudoharengus	alewife	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Clupeidae
+386582	9031	Gallus gallus	chicken	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+144772778	256425	Lissotriton helveticus	palmate newt	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Caudata	Salamandridae
+115547552	8049	Gadus morhua	Atlantic cod	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gadiformes	Gadidae
+100022630	13616	Monodelphis domestica	gray short-tailed opossum	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Didelphimorphia	Didelphidae
+107203084	9157	Parus major	Great Tit	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Paridae
+120505765	9160	Passer montanus	Eurasian tree sparrow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passeridae
+134041244	127875	Cinclus cinclus		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Cinclidae
+122995767	8236	Thunnus albacares	yellowfin tuna	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Scombriformes	Scombridae
+116562421	9515	Sapajus apella	tufted capuchin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cebidae
+141462415	31919	Numenius arquata	Eurasian curlew	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Scolopacidae
+101017005	9555	Papio anubis	olive baboon	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+109079645	7962	Cyprinus carpio	common carp	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+139295000	215367	Enoplosus armatus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Centrarchiformes	Enoplosidae
+140646377	52775	Ciconia boyciana	Oriental stork	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Ciconiiformes	Ciconiidae
+102766251	225400	Myotis davidii		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+120748645	43150	Hirundo rustica	Barn swallow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Hirundinidae
+130256748	2939378	Oenanthe melanoleuca		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Muscicapidae
+133459663	129043	Cololabis saira	Pacific saury	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Beloniformes	Belonidae
+140360901	166745	Eucyclogobius newberryi	tidewater goby	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gobiiformes	Gobiidae
+310816208	446415	Argentina silus	greater argentine	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Argentiniformes	Argentinidae
+112826688	34884	Callorhinus ursinus	northern fur seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Otariidae
+112959296	30464	Nothoprocta perdicaria		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Tinamiformes	Tinamidae
+120883039	59534	Oryx dammah	scimitar-horned oryx	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+140505015	9315	Notamacropus eugenii	tammar wallaby	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Diprotodontia	Macropodidae
+138733883	33595	Phaenicophaeus curvirostris		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Cuculiformes	Cuculidae
+101831842	10036	Mesocricetus auratus	golden hamster	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+102937814	8469	Chelonia mydas	Green sea turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Cheloniidae
+118097177	8524	Zootoca vivipara	common lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+122171289	9002	Centrocercus urophasianus	Greater sage-grouse	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+134872717	56733	Eleginops maclovinus	Patagonian blennie	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Eleginopidae
+138446487	37174	Ovis canadensis	bighorn sheep	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+142141321	3061075	Mixophyes fleayi	Fleay's barred frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Limnodynastidae
+114582635	64176	Podarcis muralis	Common wall lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+125933773	29064	Panthera uncia	snow leopard	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+129169445	161453	Dunckerocampus dactyliophorus	ringed pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+133212082	309878	Neopsephotus bourkii	Bourke's parrot	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+308244025	61862	Plecotus auritus	brown big-eared bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+104532091	279965	Antrostomus carolinensis	chuck-will's-widow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Caprimulgiformes	Caprimulgidae
+119969260	7830	Scyliorhinus canicula	smaller spotted catshark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Carcharhiniformes	Scyliorhinidae
+136357741	48155	Sylvia atricapilla	blackcap	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Sylviidae
+307065059	48744	Hyperoodon ampullatus	northern bottlenose whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Ziphiidae
+117812604	1203425	Notolabrus celidotus	New Zealand spotty	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+123818741	9423	Phyllostomus hastatus	greater spear-nosed bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Phyllostomidae
+128107178	564181	Peromyscus californicus insignis		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+133969940	8260	Platichthys flesus	European flounder	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Pleuronectidae
+146584327	8797	Rhea americana	greater rhea	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Rheiformes	Rheidae
+102564411	8496	Alligator mississippiensis	American alligator	PROTEIN_CODING	5925	NCBI Ortholog		Crocodylia	Alligatoridae
+306927852	206093	Electrona antarctica		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Myctophiformes	Myctophidae
+100716297	10141	Cavia porcellus	domestic guinea pig	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Caviidae
+116980527	386614	Amblyraja radiata	thorny skate	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Rajiformes	Rajidae
+100083537	9258	Ornithorhynchus anatinus	platypus	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Monotremata	Ornithorhynchidae
+104512355	54383	Eurypyga helias	sunbittern	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Eurypygiformes	Eurypygidae
+115866627	9731	Globicephala melas	long-finned pilot whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+125253471	75352	Megalobrama amblycephala	Wuchang bream	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Xenocyprididae
+144212783	161582	Stigmatopora nigra	wide-bodied pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+104066185	55661	Cuculus canorus	common cuckoo	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Cuculiformes	Cuculidae
+107098241	28743	Cyprinodon variegatus	sheepshead minnow	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Cyprinodontidae
+309835992	83653	Grampus griseus	Risso's dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+310880353	8843	Anser anser	Domestic goose	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+101685420	9669	Mustela putorius furo	domestic ferret	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+109456051	89399	Rhinolophus sinicus	Chinese rufous horseshoe bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Rhinolophidae
+115289499	37032	Suricata suricatta	meerkat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Herpestidae
+115594542	8175	Sparus aurata	gilthead seabream	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Spariformes	Sparidae
+306717369	111811	Caprimulgus europaeus	Eurasian nightjar	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Caprimulgiformes	Caprimulgidae
+777733	7955	Danio rerio	zebrafish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Danionidae
+115433323	375764	Sphaeramia orbicularis	orbiculate cardinalfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Kurtiformes	Apogonidae
+117059778	80427	Lacerta agilis	Sand lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+101320635	9739	Tursiops truncatus	common bottlenose dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+121290514	13397	Carcharodon carcharias	great white shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Lamniformes	Lamnidae
+102084576	8932	Columba livia	rock pigeon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Columbiformes	Columbidae
+116877353	76717	Lontra canadensis	Northern American river otter	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+126016198	109475	Suncus etruscus	white-toothed pygmy shrew	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Soricidae
+140428146	75743	Scyliorhinus torazame	cloudy catshark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Carcharhiniformes	Scyliorhinidae
+139600344	9191	Agelaius tricolor	tricolored blackbird	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Icteridae
+144261678	27787	Eretmochelys imbricata	hawksbill sea turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Cheloniidae
+140329438	30357	Pyxicephalus adspersus		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Pyxicephalidae
+100217687	59729	Taeniopygia guttata	zebra finch	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Estrildidae
+115371408	586833	Myripristis murdjan	pinecone soldierfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Holocentriformes	Holocentridae
+137454900	211600	Melanerpes formicivorus	acorn woodpecker	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Piciformes	Picidae
+116496385	219594	Aythya fuligula	tufted duck	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+128071636	109042	Tympanuchus pallidicinctus	lesser prairie-chicken	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+311166857	37598	Fringilla coelebs	chaffinch	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Fringillidae
+100135880	8022	Oncorhynchus mykiss	rainbow trout	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+104273024	57397	Apaloderma vittatum	bar-tailed trogon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Trogoniformes	Trogonidae
+125020956	48193	Mugil cephalus	flathead mullet	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Mugiliformes	Mugilidae
+133415773	693459	Phycodurus eques	leafy seadragon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+148886366	240838	Hippocampus bargibanti	pygmy seahorse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+102545797	30538	Vicugna pacos	alpaca	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Camelidae
+104305425	118200	Dryobates pubescens	Downy woodpecker	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Piciformes	Picidae
+476915	9615	Canis lupus familiaris	dog	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+125713254	42636	Brienomyrus brachyistius		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osteoglossiformes	Mormyridae
+127363993	13489	Dicentrarchus labrax	European seabass	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Moronidae
+132508903	27610	Lagenorhynchus albirostris	white-beaked dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+307104614	3371016	Cnephaeus nilssonii	northern bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+121518872	241271	Cheilinus undulatus	humphead wrasse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+135294031	48849	Passer domesticus	house sparrow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passeridae
+100049519	8090	Oryzias latipes	Japanese medaka	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Beloniformes	Adrianichthyidae
+118300850	52904	Scophthalmus maximus	turbot	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Scophthalmidae
+102445665	13735	Pelodiscus sinensis	Chinese soft-shelled turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Trionychidae
+130096514	3034132	Rhinichthys klamathensis goyatoka		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+306831567	171736	Symphodus melops	corkwing wrasse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+100397928	9483	Callithrix jacchus	white-tufted-ear marmoset	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cebidae
+108530701	61621	Rhinopithecus bieti	black snub-nosed monkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+122844854	33528	Gambusia affinis	western mosquitofish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+137211321	82174	Pseudorca crassidens	false killer whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+113988094	649802	Pipra filicauda	Wire-tailed manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+140539894	930266	Salminus brasiliensis	dorado	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Characiformes	Bryconidae
+142884643	303726	Nelusetta ayraudi	Chinaman-leatherjacket	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Tetraodontiformes	Monacanthidae
+24708	10116	Rattus norvegicus	Norway rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+116913678	10117	Rattus rattus	black rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+141992094	27790	Natator depressus	flatback sea turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Cheloniidae
+306659833	55149	Sciurus vulgaris	Eurasian red squirrel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+310997610	36212	Trachurus trachurus	Atlantic horse mackerel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Carangidae
+107531399	291302	Miniopterus natalensis		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Miniopteridae
+129624350	3119969	Bubalus kerabau	carabao	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+131919234	42410	Peromyscus eremicus	cactus mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+306808360	37610	Erithacus rubecula	European robin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Muscicapidae
+124240937	89248	Equus quagga		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Perissodactyla	Equidae
+125435959	933632	Sphaerodactylus townsendi		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Sphaerodactylidae
+128784794	81927	Vidua chalybeata		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Viduidae
+140727944	2704970	Hemitrygon akajei	red stingray	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Myliobatiformes	Dasyatidae
+306749800	61643	Taurulus bubalis		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Cottidae
+121337243	356909	Onychostruthus taczanowskii	white-rumped snowfinch	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passeridae
+124099050	9995	Marmota monax	woodchuck	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+148408695	670488	Hippichthys cyanospilos	blue-spotted pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+310739169	933932	Silurus aristotelis	Aristotle's catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Siluridae
+113440957	8673	Pseudonaja textilis		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Elapidae
+101386367	9708	Odobenus rosmarus divergens	Pacific walrus	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Odobenidae
+117021434	59479	Rhinolophus ferrumequinum	greater horseshoe bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Rhinolophidae
+452715	9598	Pan troglodytes	chimpanzee	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hominidae
+100708745	8128	Oreochromis niloticus	Nile tilapia	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+102105165	181119	Pseudopodoces humilis	Tibetan ground-tit	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Paridae
+104340408	188344	Leptosomus discolor	cuckoo roller	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Leptosomiformes	Leptosomidae
+123924944	9662	Meles meles	Eurasian badger	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+134348164	723540	Mobula hypostoma	lesser devil ray	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Myliobatiformes	Myliobatidae
+142403324	33587	Mycteria americana	wood stork	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Ciconiiformes	Ciconiidae
+306761077	446457	Telmatherina bonti		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Atheriniformes	Telmatherinidae
+308039307	187126	Nesoenas mayeri	pink pigeon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Columbiformes	Columbidae
+311200534	9123	Gallinula chloropus	common moorhen	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Gruiformes	Rallidae
+104281590	50402	Charadrius vociferus	killdeer	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Charadriidae
+121932724	8520	Sceloporus undulatus	fence lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Phrynosomatidae
+121580008	59861	Coregonus clupeaformis	lake whitefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+119702351	1094192	Motacilla alba alba		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Motacillidae
+140199166	1983395	Mobula birostris	giant manta	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Myliobatiformes	Myliobatidae
+311589241	83528	Acomys minous	Crete spiny mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+110579773	29088	Neomonachus schauinslandi	Hawaiian monk seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Phocidae
+126649171	478635	Myiozetetes cayanensis		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Tyrannidae
+101976066	43179	Ictidomys tridecemlineatus	thirteen-lined ground squirrel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+110387715	8996	Numida meleagris	helmeted guineafowl	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Numididae
+120822017	69293	Gasterosteus aculeatus	three-spined stickleback	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Gasterosteidae
+120544659	8168	Perca fluviatilis	European perch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Percidae
+102366565	7897	Latimeria chalumnae	coelacanth	PROTEIN_CODING	5925	NCBI Ortholog		Coelacanthiformes	Coelacanthidae
+102812359	185453	Chrysochloris asiatica	Cape golden mole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Afrosoricida	Chrysochloridae
+120995935	8384	Bufo bufo	common toad	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Bufonidae
+131080173	44398	Melospiza georgiana		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+115468634	1415580	Microcaecilia unicolor		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Gymnophiona	Siphonopidae
+102312280	8153	Haplochromis burtoni	Burton's mouthbrooder	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+113625609	3371155	Aethalodelphis obliquidens	Pacific white-sided dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+123839719	9716	Mirounga angustirostris	Northern elephant seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Phocidae
+125456947	3053191	Stegostoma tigrinum		PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Orectolobiformes	Stegostomatidae
+135448624	257770	Zonotrichia leucophrys gambelii		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+143740953	180520	Siphateles boraxobius	Borax Lake chub	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+101623943	143302	Condylura cristata	star-nosed mole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Talpidae
+127048326	286002	Gopherus flavomarginatus	Mexican gopher tortoise	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Testudinidae
+133466870	161469	Phyllopteryx taeniolatus	common seadragon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+308496980	77218	Rhinolophus hipposideros	lesser horseshoe bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Rhinolophidae
+113489292	194338	Athene cunicularia	burrowing owl	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Strigiformes	Strigidae
+140250571	46218	Excalfactoria chinensis	blue-breasted quail	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+308091112	948025	Gymnoscopelus braueri		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Myctophiformes	Myctophidae
+104053328	9209	Phalacrocorax carbo	great cormorant	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Suliformes	Phalacrocoracidae
+118235087	7936	Anguilla anguilla	European eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Anguilliformes	Anguillidae
+122907082	452646	Neogale vison	American mink	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+133491667	300417	Syngnathoides biaculeatus	alligator pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+309878715	189534	Aythya marila	greater scaup	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+100914196	9305	Sarcophilus harrisii	Tasmanian devil	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Dasyuromorphia	Dasyuridae
+126058143	99487	Elephas maximus indicus		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Proboscidea	Elephantidae
+136137435	9742	Phocoena phocoena	harbor porpoise	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Phocoenidae
+137469438	187417	Anomalospiza imberbis		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Viduidae
+115652652	1825980	Gopherus evgoodei	Goodes thornscrub tortoise	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Testudinidae
+126940411	257877	Macaca thibetana thibetana		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+138108265	39617	Aphelocoma coerulescens	scrub jay	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+102436007	59463	Myotis lucifugus	little brown bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+100380330	8030	Salmo salar	Atlantic salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+104402086	176057	Nestor notabilis	Kea	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+132228354	98922	Myotis daubentonii	Daubenton's bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+113949817	415028	Corapipo altera	White-ruffed manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+146378876	32509	Perissodus microlepis		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+146509687	420107	Neolamprologus multifasciatus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+103072166	118797	Lipotes vexillifer	Yangtze River dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Lipotidae
+117671148	94885	Pantherophis guttatus		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Colubridae
+130358619	327740	Hyla sarda		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Hylidae
+134414559	1914991	Melospiza melodia melodia		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+143827205	143630	Paroedura picta		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Gekkonidae
+149473254	386267	Staurois parvus		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Ranidae
+129464058	9590	Symphalangus syndactylus	siamang	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hylobatidae
+133551212	159077	Nerophis ophidion	straightnose pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+146358834	8554	Heloderma suspectum	Gila monster	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Helodermatidae
+306911485	135647	Barbatula barbatula	stone loach	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Nemacheilidae
+114567128	8167	Perca flavescens	yellow perch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Percidae
+140608190	143281	Canis lupus baileyi	Mexican gray wolf	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+310692248	662736	Podarcis liolepis	Columbretes wall lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+102205257	303518	Pundamilia nyererei		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+119475899	72105	Sebastes umbrosus	honeycomb rockfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Sebastidae
+127391730	8895	Apus apus	common swift	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Apodiformes	Apodidae
+311441438	219593	Aythya ferina	common pochard	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+102054877	345164	Falco cherrug	Saker falcon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Falconiformes	Falconidae
+113541559	310915	Pangasianodon hypophthalmus	striped catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Pangasiidae
+119031215	8177	Acanthopagrus latus	yellowfin seabream	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Spariformes	Sparidae
+306704911	56726	Pholis gunnellus	rock gunnel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Pholidae
+308605280	48745	Mesoplodon bidens	Sowerby's beaked whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Ziphiidae
+129113372	229290	Anoplopoma fimbria	sablefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Anoplopomatidae
+109306521	8502	Crocodylus porosus	Australian saltwater crocodile	PROTEIN_CODING	5925	NCBI Ortholog		Crocodylia	Crocodylidae
+113902230	30522	Bos indicus x Bos taurus	hybrid cattle	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+124397827	175797	Silurus meridionalis		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Siluridae
+137108243	215402	Channa argus	northern snakehead	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Anabantiformes	Channidae
+112119962	2587831	Terrapene triunguis	Three-toed box turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Emydidae
+114153224	32473	Xiphophorus couchianus	Monterrey platyfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+116388918	433405	Anarrhichthys ocellatus	wolf-eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Anarhichadidae
+129423489	75329	Misgurnus anguillicaudatus	oriental weatherfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cobitidae
+102952365	9694	Panthera tigris	tiger	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+109302248	94835	Gavialis gangeticus	Gharial	PROTEIN_CODING	5925	NCBI Ortholog		Crocodylia	Gavialidae
+112678896	286419	Canis lupus dingo	dingo	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+135263703	7938	Anguilla rostrata	American eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Anguilliformes	Anguillidae
+135776307	90735	Paramisgurnus dabryanus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cobitidae
+100462155	9601	Pongo abelii	Sumatran orangutan	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hominidae
+100673196	9785	Loxodonta africana	African savanna elephant	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Proboscidea	Elephantidae
+109691094	51338	Castor canadensis	American beaver	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Castoridae
+136001942	187106	Caloenas nicobarica	Nicobar pigeon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Columbiformes	Columbidae
+309424848	8853	Branta canadensis	Canada goose	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+102036868	48883	Geospiza fortis	medium ground-finch	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Thraupidae
+137013110	933992	Chanodichthys erythropterus	predatory carp	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Xenocyprididae
+141753203	394691	Sebastes fasciatus	Acadian redfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Sebastidae
+142054368	126867	Phalacrocorax aristotelis		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Suliformes	Phalacrocoracidae
+145353444	263684	Carcharhinus amblyrhynchos	grey reef shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Carcharhiniformes	Carcharhinidae
+306984253	58324	Phoxinus phoxinus	Eurasian minnow	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+311277260	48668	Rutilus rutilus	roach minnow	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+132988211	508554	Labrus mixtus	cuckoo wrasse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+142195608	238119	Leptodactylus fuscus	rufous frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Leptodactylidae
+105552849	9568	Mandrillus leucophaeus	drill	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+110325233	10093	Mus pahari	shrew mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+141963583	126797	Athene noctua		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Strigiformes	Strigidae
+100951476	30611	Otolemur garnettii	small-eared galago	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Galagidae
+109628702	8255	Paralichthys olivaceus	Japanese flounder	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Paralichthyidae
+118651068	51298	Myotis myotis		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+108309540	2715852	Cebus imitator	Panamanian white-faced capuchin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cebidae
+128622184	66913	Ictalurus furcatus	blue catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Ictaluridae
+130214165	1142201	Danio aesculapii		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Danionidae
+104642853	100784	Balearica regulorum gibbericeps	East African grey crowned-crane	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Gruiformes	Gruidae
+120494516	90988	Pimephales promelas	fathead minnow	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+311097928	38527	Abramis brama	common bream	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+134157902	407982	Pezoporus occidentalis	night parrot	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+139657134	166261	Centroberyx affinis	redfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Beryciformes	Berycidae
+148658409	572540	Lepisosteus platostomus	shortnose gar	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Semionotiformes	Lepisosteidae
+118540186	9711	Halichoerus grypus	gray seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Phocidae
+119420677	451745	Nematolebias whitei	Rio pearlfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Rivulidae
+125348277	214514	Perognathus longimembris pacificus	Pacific pocket mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Heteromyidae
+103367245	144197	Stegastes partitus	bicolor damselfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Pomacentridae
+112933932	9627	Vulpes vulpes	red fox	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+116467261	81572	Hylobates moloch	silvery gibbon	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hylobatidae
+129556262	68408	Moschus berezovskii	Chinese forest musk deer	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Moschidae
+131458081	90069	Solea solea	common sole	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Soleidae
+133607518	546530	Nerophis lumbriciformis	worm pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+101607183	51337	Jaculus jaculus	lesser Egyptian jerboa	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Dipodidae
+117362174	260995	Geotrypetes seraphini	Gabon caecilian	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Gymnophiona	Dermophiidae
+126387807	300413	Epinephelus moara	kelp grouper	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Serranidae
+110309179	10089	Mus caroli	Ryukyu mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+144598873	667116	Rhinoraja longicauda	white-bellied softnose skate	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Rajiformes	Arhynchobatidae
+309974517	3371109	Leucopleurus acutus	Atlantic white-sided dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+107141039	9994	Marmota marmota marmota	Alpine marmot	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+128057539	37181	Budorcas taxicolor	takin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+142039559	30397	Buteo buteo	common buzzard	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Accipitridae
+307176916	9737	Stenella coeruleoalba	striped dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+309458266	35669	Larus argentatus	herring gull	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Laridae
+114508470	89673	Phyllostomus discolor	pale spear-nosed bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Phyllostomidae
+146974425	83875	Trachurus japonicus	Japanese jack mackerel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Carangidae
+307239992	64108	Zeus faber	John dory	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Zeiformes	Zeidae
+115350578	223781	Aquila chrysaetos chrysaetos		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Accipitridae
+127627880	154827	Xyrauchen texanus	razorback sucker	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Catostomidae
+134079815	27697	Sardina pilchardus	European sardine	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Clupeidae
+311025986	426098	Eutrigla gurnardus	grey gurnard	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Triglidae
+104146563	8801	Struthio camelus	African ostrich	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Struthioniformes	Struthionidae
+114698792	10041	Peromyscus leucopus	white-footed mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+103395441	244447	Cynoglossus semilaevis	tongue sole	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Cynoglossidae
+103615188	85066	Corvus brachyrhynchos	American crow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+115818342	29144	Chanos chanos	milkfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gonorynchiformes	Chanidae
+120057128	8040	Salvelinus namaycush	lake trout	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+123963094	147949	Micropterus dolomieu	smallmouth bass	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Centrarchiformes	Centrarchidae
+127013874	33616	Gymnogyps californianus	California condor	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Cathartidae
+141203527	111132	Phyllobates terribilis		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Dendrobatidae
+130144956	345155	Falco biarmicus	lanner falcon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Falconiformes	Falconidae
+142078907	1323832	Calonectris borealis	Cory's shearwater	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Procellariiformes	Procellariidae
+101133237	9595	Gorilla gorilla gorilla	western lowland gorilla	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hominidae
+117381150	409849	Periophthalmus magnuspinnatus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gobiiformes	Gobiidae
+118622512	27622	Molossus molossus	Pallas's mastiff bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Molossidae
+104662760	61622	Rhinopithecus roxellana	golden snub-nosed monkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+105066145	9837	Camelus bactrianus	Bactrian camel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Camelidae
+113419577	8663	Notechis scutatus	mainland tiger snake	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Elapidae
+125636578	8467	Caretta caretta	loggerhead turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Cheloniidae
+130407652	1582913	Triplophysa dalaica		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Nemacheilidae
+132323605	30427	Haemorhous mexicanus	house finch	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Fringillidae
+104690005	932674	Corvus cornix cornix		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+122482016	37029	Prionailurus bengalensis	leopard cat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+117742541	8103	Cyclopterus lumpus	lumpfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Cyclopteridae
+121083431	148594	Falco naumanni	lesser kestrel	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Falconiformes	Falconidae
+123240551	191870	Gracilinanus agilis	Agile Gracile Mouse Opossum	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Didelphimorphia	Didelphidae
+130385173	1042646	Gadus chalcogrammus	walleye pollock	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gadiformes	Gadidae
+138738775	1343680	Narcine bancroftii	Caribbean electric ray	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Torpediniformes	Narcinidae
+311142749	59291	Coregonus lavaretus	common whitefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+103201637	1230840	Orycteropus afer afer		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Tubulidentata	Orycteropodidae
+103259274	1868482	Carlito syrichta	Philippine tarsier	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Tarsiidae
+107284299	103944	Protobothrops mucrosquamatus	brown spotted pit viper	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Viperidae
+118839187	9337	Trichosurus vulpecula	common brushtail	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Diprotodontia	Phalangeridae
+120734163	43689	Simochromis diagramma		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+139794110	472823	Heliangelus exortis		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Apodiformes	Trochilidae
+103812574	9135	Serinus canaria	Common canary	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Fringillidae
+113634924	1234273	Tachysurus fulvidraco	yellow catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Bagridae
+137605921	241820	Antennarius striatus	striated frogfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Lophiiformes	Antennariidae
+138142585	3040969	Petaurus breviceps papuanus		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Diprotodontia	Petauridae
+307216828	1330250	Podarcis cretensis		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+111653978	1841481	Seriola lalandi dorsalis		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Carangidae
+134135540	8795	Rhea pennata		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Rheiformes	Rheidae
+308365752	196075	Sprattus sprattus	European sprat	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Clupeidae
+109875635	8019	Oncorhynchus kisutch	coho salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+112406557	1706337	Neophocaena asiaeorientalis asiaeorientalis	Yangtze finless porpoise	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Phocoenidae
+141939607	36305	Strix uralensis	Ural owl	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Strigiformes	Strigidae
+308386963	454631	Rhamphochromis sp. 'chilingali'		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+104841601	52644	Haliaeetus leucocephalus	bald eagle	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Accipitridae
+105587764	9531	Cercocebus atys	sooty mangabey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+116064830	283035	Sander lucioperca	pikeperch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Percidae
+141094434	92724	Dendrobates tinctorius	dyeing poison frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Dendrobatidae
+307145124	8284	Squalius cephalus	European chub	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+133376136	261503	Rhineura floridana		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Rhineuridae
+307017787	101497	Notothenia rossii	marbled rockcod	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Nototheniidae
+122803525	7888	Protopterus annectens	West African lungfish	PROTEIN_CODING	5925	NCBI Ortholog		Ceratodontiformes	Protopteridae
+109512505	109280	Hippocampus comes	tiger tail seahorse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+103797711	57068	Acanthisitta chloris	rifleman	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Acanthisittidae
+121709993	34773	Alosa sapidissima	American shad	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Clupeidae
+101870267	13146	Melopsittacus undulatus	budgerigar	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittaculidae
+104320178	8969	Haliaeetus albicilla	white-tailed eagle	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Accipitridae
+104871177	885580	Fukomys damarensis	Damara mole-rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Bathyergidae
+119142701	120794	Falco rusticolus	gyrfalcon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Falconiformes	Falconidae
+136587446	57060	Eleutherodactylus coqui	Puerto Rican coqui	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Eleutherodactylidae
+144005896	1073243	Festucalex cinctus	girdled pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+144068210	161581	Stigmatopora argus	spotted pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+122112815	105255	Dipodomys spectabilis	banner-tailed kangaroo rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Heteromyidae
+127152067	84645	Labeo rohita	rohu	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+132566607	13085	Heteronotia binoei	common prickly gecko	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Gekkonidae
+124071295	75038	Scatophagus argus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Scatophagidae
+122447603	1574408	Cervus canadensis	elk	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Cervidae
+126045065	8957	Astur gentilis	Northern goshawk	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Accipitridae
+133049234	30532	Dama dama	fallow deer	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Cervidae
+101390253	73337	Ceratotherium simum simum	southern white rhinoceros	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Perissodactyla	Rhinocerotidae
+141791964	147232	Halichoeres trimaculatus	threespot wrasse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+308714638	40816	Grus grus	Eurasian crane	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Gruiformes	Gruidae
+106971960	32536	Acinonyx jubatus	cheetah	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+114060928	164674	Empidonax traillii	willow flycatcher	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Tyrannidae
+123791847	9643	Ursus americanus	American black bear	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Ursidae
+115154441	8032	Salmo trutta	river trout	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+122206562	9689	Panthera leo	lion	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+137752219	9764	Eschrichtius robustus	grey whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Eschrichtiidae
+108279123	7998	Ictalurus punctatus	channel catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Ictaluridae
+128370993	13676	Scomber japonicus	chub mackerel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Scombriformes	Scombridae
+141919668	111821	Strix aluco	Tawny owl	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Strigiformes	Strigidae
+122554942	36176	Chiloscyllium plagiosum	whitespotted bambooshark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Orectolobiformes	Hemiscylliidae
+124009678	8017	Oncorhynchus gorbuscha	pink salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+308303869	473322	Nannobrachium achirus	lantern fish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Myctophiformes	Myctophidae
+116700602	54343	Etheostoma spectabile	orangethroat darter	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Percidae
+128456700	8262	Pleuronectes platessa	European plaice	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Pleuronectidae
+136113338	372321	Patagioenas fasciata	band-tailed pigeon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Columbiformes	Columbidae
+111146911	391180	Enhydra lutris kenyoni	northern sea otter	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+139156556	121349	Erythrolamprus reginae	royal ground snake	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Dipsadidae
+121654509	1250792	Melanotaenia boesemani	Boeseman's rainbowfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Atheriniformes	Melanotaeniidae
+125321874	134902	Corvus hawaiiensis	hawaiian crow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+309386603	2025560	Natrix helvetica		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Natricidae
+149875007	68455	Crocodylus siamensis	Siamese crocodile	PROTEIN_CODING	5925	NCBI Ortholog		Crocodylia	Crocodylidae
+118820006	42526	Colossoma macropomum	tambaqui	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Characiformes	Serrasalmidae
+123368763	74926	Mauremys mutica	yellowpond turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Geoemydidae
+138670702	111125	Ranitomeya imitator	mimic poison frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Dendrobatidae
+102379703	38654	Alligator sinensis	Chinese alligator	PROTEIN_CODING	5925	NCBI Ortholog		Crocodylia	Alligatoridae
+113919651	9704	Zalophus californianus	California sea lion	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Otariidae
+123597328	46844	Leopardus geoffroyi	Geoffroy's cat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+145528709	439328	Giraffa tippelskirchi		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Giraffidae
+102251785	109478	Myotis brandtii	Brandt's bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+105980484	10020	Dipodomys ordii	Ord's kangaroo rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Heteromyidae
+131138674	161450	Doryrhamphus excisus	bluestripe pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+534712	9913	Bos taurus	domestic cattle	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+102183886	9925	Capra hircus	goat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+146444735	1497555	Lichenostomus cassidix	helmeted honeyeater	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Meliphagidae
+311268920	8173	Pagrus pagrus	common seabream	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Spariformes	Sparidae
+101806985	59894	Ficedula albicollis	Collared flycatcher	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Muscicapidae
+103677688	29073	Ursus maritimus	polar bear	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Ursidae
+104501873	175836	Buceros rhinoceros silvestris		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Bucerotiformes	Bucerotidae
+104579245	94827	Tinamus guttatus	white-throated tinamou	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Tinamiformes	Tinamidae
+108792451	125878	Nanorana parkeri		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Dicroglossidae
+146565527	35575	Mchenga conophoros		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+147320417	3705843	Aulonocara sp. 'chitande type north' Nkhata Bay		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+104155081	54380	Cariama cristata	Red-legged seriema	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Cariamiformes	Cariamidae
+104336922	30419	Opisthocomus hoazin		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Opisthocomiformes	Opisthocomidae
+134452396	184585	Engraulis encrasicolus	European anchovy	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Engraulidae
+147248781	150448	Aulostomus chinensis	Chinese trumpetfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Aulostomidae
+114032731	29139	Vombatus ursinus	common wombat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Diprotodontia	Vombatidae
+141508468	92651	Macrotis lagotis	bilby	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Peramelemorphia	Peramelidae
+147698381	8324	Lissotriton vulgaris	common newt	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Caudata	Salamandridae
+311318697	473354	Borostomias antarcticus	large-eye snaggletooth	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Stomiiformes	Stomiidae
+103040648	7994	Astyanax mexicanus	Mexican tetra	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Characiformes	Acestrorhamphidae
+115053998	173247	Echeneis naucrates	live sharksucker	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Echeneidae
+121952289	160734	Plectropomus leopardus	leopard coralgrouper	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Serranidae
+134330402	2290929	Trichomycterus rosablanca		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Trichomycteridae
+144506292	112232	Mustelus asterias	starry smooth-hound	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Carcharhiniformes	Triakidae
+102230233	8083	Xiphophorus maculatus	southern platyfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+103593663	482537	Galeopterus variegatus	Sunda flying lemur	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Dermoptera	Cynocephalidae
+106516385	52670	Austrofundulus limnaeus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Rivulidae
+146660444	304217	Rhamphochromis longiceps	tigerfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+105510064	336983	Colobus angolensis palliatus		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+119895662	27706	Micropterus salmoides	largemouth bass	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Centrarchiformes	Centrarchidae
+134382223	110931	Cynocephalus volans	Philippine flying lemur	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Dermoptera	Cynocephalidae
+147193722	109282	Hippocampus guttulatus	long-snouted seahorse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+101793414	8839	Anas platyrhynchos	mallard	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+121459112	111838	Microtus oregoni	creeping vole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+134637246	158779	Pelmatolapia mariae	spotted tilapia	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+308259109	39082	Muscardinus avellanarius	hazel dormouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Gliridae
+108893878	8187	Lates calcarifer	barramundi perch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Centropomidae
+105023905	8010	Esox lucius	northern pike	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Esociformes	Esocidae
+108440774	42514	Pygocentrus nattereri	red-bellied piranha	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Characiformes	Serrasalmidae
+113143205	205130	Mastacembelus armatus	zig-zag eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Synbranchiformes	Mastacembelidae
+113186261	9999	Urocitellus parryii	Arctic ground squirrel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+118728588	59472	Pipistrellus kuhlii	Kuhl's pipistrelle	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+121657983	68294	Corvus kubaryi	Mariana crow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+104553276	57412	Colius striatus	speckled mousebird	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Coliiformes	Coliidae
+140911269	8472	Lepidochelys kempii	Atlantic ridley	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Cheloniidae
+144691406	57982	Cetorhinus maximus		PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Lamniformes	Cetorhinidae
+309545603	45623	Pelophylax lessonae	pool frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Ranidae
+100549197	9103	Meleagris gallopavo	turkey	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+111950388	2691554	Salvelinus sp. IW2-2015		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+129868506	8038	Salvelinus fontinalis	brook trout	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+143333249	39042	Chaetodon auriga	threadfin butterflyfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Chaetodontiformes	Chaetodontidae
+311233670	948063	Notolepis coatsorum	Antarctic jonasfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Aulopiformes	Paralepididae
+104984371	43346	Bison bison bison		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+109985266	56723	Labrus bergylta	ballan wrasse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+111175081	9749	Delphinapterus leucas	beluga whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Monodontidae
+124876124	208333	Girardinichthys multiradiatus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Goodeidae
+132682091	9690	Panthera onca	jaguar	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+308121630	56720	Lipophrys pholis	shanny	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Blenniiformes	Blenniidae
+104483795	187382	Chlamydotis macqueenii	Macqueen's bustard	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Otidiformes	Otididae
+106829635	9793	Equus asinus	donkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Perissodactyla	Equidae
+118122075	195615	Hippoglossus stenolepis	Pacific halibut	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Pleuronectidae
+122745332	33562	Dromiciops gliroides	monito del monte	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Microbiotheria	Microbiotheriidae
+101568675	10160	Octodon degus	degu	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Octodontidae
+111938847	156563	Cyanistes caeruleus	blue tit	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Paridae
+132780951	38937	Anolis sagrei	brown anole	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Anolidae
+115092197	194408	Rhinatrema bivittatum	two-lined caecilian	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Gymnophiona	Rhinatrematidae
+132895468	443677	Neoarius graeffei	lesser salmon catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Ariidae
+104390012	8897	Chaetura pelagica	chimney swift	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Apodiformes	Apodidae
+117517574	390379	Thalassophryne amazonica		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Batrachoidiformes	Batrachoididae
+130483945	460621	Euleptes europaea	tarantolino	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Sphaerodactylidae
+137876583	271503	Cebidichthys violaceus	monkeyface prickleback	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Stichaeidae
+116574320	36723	Mustela erminea	ermine	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+127467382	415023	Manacus candei	White-collared manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+131813843	9666	Mustela lutreola	European mink	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+108934475	113540	Scleropages formosus	Asian bonytongue	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osteoglossiformes	Osteoglossidae
+110469557	40157	Lonchura striata	white-rumped munia	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Estrildidae
+129080865	1884717	Pteronotus mesoamericanus		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Mormoopidae
+144288078	68724	Canis aureus	golden jackal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+102516870	419612	Camelus ferus	Wild Bactrian camel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Camelidae
+110168135	150288	Boleophthalmus pectinirostris	great blue-spotted mudskipper	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gobiiformes	Gobiidae
+134507278	51853	Candoia aspera		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Candoiidae
+128507450	13013	Clarias gariepinus	North African catfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Clariidae
+137677883	48427	Nyctibius grandis		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Nyctibiiformes	Nyctibiidae
+137803002	304258	Clinocottus analis	woolly sculpin	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Cottidae
+140117949	76066	Engystomops pustulosus	Tungara frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Leptodactylidae
+147160976	1095086	Leptonotus elevatus	pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+148386174	161585	Syngnathus floridae	dusky pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+309345603	140042	Podarcis erhardii		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+101038309	27679	Saimiri boliviensis	Bolivian squirrel monkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cebidae
+100973837	9597	Pan paniscus	pygmy chimpanzee	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hominidae
+104131621	188379	Egretta garzetta	little egret	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Pelecaniformes	Ardeidae
+102926964	230844	Peromyscus maniculatus bairdii	prairie deer mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+113574008	8005	Electrophorus electricus	electric eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gymnotiformes	Gymnotidae
+122177703	30410	Lagopus leucura	white-tailed ptarmigan	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+129011272	9600	Pongo pygmaeus	Bornean orangutan	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hominidae
+132413943	9728	Delphinus delphis	saddleback dolphin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+119054193	9417	Artibeus jamaicensis	Jamaican fruit-eating bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Phyllostomidae
+102694078	7918	Lepisosteus oculatus	spotted gar	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Semionotiformes	Lepisosteidae
+107308151	93934	Coturnix japonica	Japanese quail	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+143173632	9234	Aptenodytes patagonicus	king penguin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Sphenisciformes	Spheniscidae
+309604587	257867	Platalea leucorodia	Eurasian spoonbill	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Pelecaniformes	Threskiornithidae
+309849245	36239	Mustela nivalis	least weasel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+115395569	181472	Salarias fasciatus	jewelled blenny	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Blenniiformes	Blenniidae
+120300330	88082	Crotalus tigris	Tiger rattlesnake	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Viperidae
+138088990	34865	Capricornis sumatraensis	Sumatran serow	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+142009608	44489	Carettochelys insculpta	pitted-shelled turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Carettochelyidae
+142402290	219752	Odontesthes bonariensis	pejerrey	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Atheriniformes	Atherinopsidae
+130537381	433684	Takifugu flavidus	sansaifugu	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Tetraodontiformes	Tetraodontidae
+146318824	211835	Lutjanus erythropterus	crimson snapper	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Lutjaniformes	Lutjanidae
+146802317	8323	Triturus cristatus	warty newt	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Caudata	Salamandridae
+136746980	2972642	Amia ocellicauda		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Amiiformes	Amiidae
+136285239	190680	Chamaea fasciata		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Sylviidae
+146699970	163618	Copadichromis virginalis		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+101995667	79684	Microtus ochrogaster	prairie vole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+102066585	44394	Zonotrichia albicollis	white-throated sparrow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+113169810	64144	Anabas testudineus	climbing perch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Anabantiformes	Anabantidae
+308427749	13151	Micromys minutus	European harvest mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+309406173	37045	Phaethon aethereus		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Phaethontiformes	Phaethontidae
+115603985	2489341	Strigops habroptila	Kakapo	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+120524037	55291	Polypterus senegalus	gray bichir	PROTEIN_CODING	5925	NCBI Ortholog	Cladistia	Polypteriformes	Polypteridae
+148830679	7917	Atractosteus spatula	alligator gar	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Semionotiformes	Lepisosteidae
+107520925	9407	Rousettus aegyptiacus	Egyptian rousette	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Pteropodidae
+118775094	118141	Megalops cyprinoides	Indo-Pacific tarpon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Elopiformes	Megalopidae
+128339583	884348	Hemicordylus capensis	graceful crag lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Cordylidae
+132352655	2746895	Balaenoptera ricei	Rice's whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Balaenopteridae
+125981768	161590	Syngnathus scovelli	Gulf pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+308482941	74359	Podarcis pityusensis		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+133168170	161592	Syngnathus typhle	broad-nosed pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+102145859	9541	Macaca fascicularis	crab-eating macaque	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+104010954	128390	Nipponia nippon	crested ibis	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Pelecaniformes	Threskiornithidae
+110126700	9874	Odocoileus virginianus	white-tailed deer	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Cervidae
+103177409	7868	Callorhinchus milii	elephant shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Chimaeriformes	Callorhinchidae
+114445996	210632	Parambassis ranga	Indian glassy fish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Ambassidae
+131743470	27615	Kogia breviceps	pygmy sperm whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Physeteridae
+142835501	10058	Microtus pennsylvanicus	meadow vole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+308554013	9433	Miniopterus schreibersii	Schreibers' long-fingered bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Miniopteridae
+309647257	9770	Balaenoptera physalus	Fin whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Balaenopteridae
+310874961	1091426	Protomyctophum parallelum	parallel lanternfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Myctophiformes	Myctophidae
+116631650	9720	Phoca vitulina	harbor seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Phocidae
+124512196	61384	Lynx rufus	bobcat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+104037946	36300	Pelecanus crispus	Dalmatian pelican	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Pelecaniformes	Pelecanidae
+128820621	187451	Vidua macroura	Pin-tailed whydah	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Viduidae
+100144755	9940	Ovis aries	sheep	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+114210238	34886	Eumetopias jubatus	Steller sea lion	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Otariidae
+125698667	64668	Lagopus muta	rock ptarmigan	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+127230188	109678	Phodopus roborovskii	desert hamster	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+131572493	2857398	Ammospiza caudacuta		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+122888821	119488	Siniperca chuatsi	mandarin fish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Centrarchiformes	Sinipercidae
+129702828	7782	Leucoraja erinaceus	little skate	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Rajiformes	Rajidae
+143482376	698409	Brachyhypopomus gauderio		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gymnotiformes	Hypopomidae
+100752928	10029	Cricetulus griseus	Chinese hamster	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+132461470	80720	Gadus macrocephalus	Pacific cod	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gadiformes	Gadidae
+147213748	215343	Fistularia commersonii	bluespotted cornetfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Fistulariidae
+117774464	8267	Hippoglossus hippoglossus	Atlantic halibut	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Pleuronectidae
+121353236	221976	Pyrgilauda ruficollis	rufous-necked snowfinch	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passeridae
+127202180	60746	Acomys russatus	golden spiny mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+130884647	269649	Chionomys nivalis	European snow vole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+131584855	48891	Poecile atricapillus	Black-capped chickadee	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Paridae
+101441708	9361	Dasypus novemcinctus	nine-banded armadillo	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Cingulata	Dasypodidae
+119506650	27675	Choloepus didactylus	southern two-toed sloth	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Pilosa	Megalonychidae
+129196495	9117	Grus americana	Whooping crane	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Gruiformes	Gruidae
+130191681	2059687	Pseudoliparis swirei		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Liparidae
+131198789	499056	Ahaetulla prasina		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Colubridae
+104954675	8208	Notothenia coriiceps	black rockcod	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Nototheniidae
+105490695	9545	Macaca nemestrina	pig-tailed macaque	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+128934298	40204	Melozone crissalis	California towhee	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Passerellidae
+136668591	27720	Hoplias malabaricus	trahira	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Characiformes	Erythrinidae
+103013752	9767	Balaenoptera acutorostrata	minke whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Balaenopteridae
+138792558	150705	Dendropsophus ebraccatus	hourglass treefrog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Hylidae
+115792441	63155	Archocentrus centrarchus	flier cichlid	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+116992417	91951	Catharus ustulatus	Swainson's thrush	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Turdidae
+129678906	48139	Psammomys obesus	fat sand rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+133993817	13677	Scomber scombrus	Atlantic mackerel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Scombriformes	Scombridae
+117063258	54180	Trachypithecus francoisi	Francois's langur	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+308595948	90520	Podarcis bocagei		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+103913489	9238	Pygoscelis adeliae	Adelie penguin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Sphenisciformes	Spheniscidae
+136655721	71010	Tiliqua scincoides		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Scincidae
+124985088	30640	Sciurus carolinensis	gray squirrel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+125096420	9657	Lutra lutra	Eurasian river otter	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+138637071	100188	Brachyistius frenatus	kelp perch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Embiotocidae
+125310422	278164	Alosa alosa	allis shad	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Clupeidae
+102737296	9713	Leptonychotes weddellii	Weddell seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Phocidae
+112988163	8790	Dromaius novaehollandiae	emu	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Casuariiformes	Dromaiidae
+130906684	161448	Corythoichthys intestinalis	scribbled pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+139925285	166262	Centroberyx gerrardi	bight redfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Beryciformes	Berycidae
+140279756	355514	Leuresthes tenuis	California grunion	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Atheriniformes	Atherinopsidae
+148348832	129916	Urocampus carinirostris		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+307137371	27704	Gobio gobio	gudgeon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Gobionidae
+309570971	30423	Coloeus monedula	jackdaw	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+311502715	48171	Chelon labrosus	thicklip grey mullet	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Mugiliformes	Mugilidae
+105725921	37293	Aotus nancymaae	Ma's night monkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Aotidae
+139309060	94852	Pituophis catenifer annectens		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Colubridae
+144036375	642989	Vanacampus margaritifer	mother-of-pearl pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+310906538	43581	Zosterops lateralis	silver-eye	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Zosteropidae
+100493114	8364	Xenopus tropicalis	tropical clawed frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Pipidae
+118009434	9715	Mirounga leonina	Southern elephant seal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Phocidae
+125392129	447135	Myodes glareolus	Bank vole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+310928032	90074	Microchirus variegatus	thickback sole	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Soleidae
+311354049	81636	Micromesistius poutassou	blue whiting	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gadiformes	Gadidae
+103214406	60711	Chlorocebus sabaeus	green monkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+115018956	56716	Cottoperca gobio		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Bovichtidae
+120929606	8407	Rana temporaria	common frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Ranidae
+129331342	481883	Eublepharis macularius		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Eublepharidae
+130182678	2871759	Seriola aureovittata		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Carangidae
+134515382	1192867	Chroicocephalus ridibundus	black-headed gull	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Laridae
+121062325	8869	Cygnus olor	mute swan	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+121616923	109905	Chelmon rostratus	copperband butterflyfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Chaetodontiformes	Chaetodontidae
+137046991	51549	Pseudorasbora parva	stone moroko	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Gobionidae
+139607488	443729	Trachinotus anak	oyster pompano	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Carangidae
+309792686	52113	Mesoplodon mirus	True's beaked whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Ziphiidae
+105300023	132908	Pteropus vampyrus	large flying fox	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Pteropodidae
+117270312	310571	Epinephelus lanceolatus	giant grouper	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Serranidae
+310785678	88708	Poromitra crassiceps	crested bigscale	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Beryciformes	Melamphaidae
+105101803	9838	Camelus dromedarius	Arabian camel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Camelidae
+133258224	9906	Bos javanicus	banteng	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+137545934	752182	Hyperolius riggenbachi	Riggenbach's reed frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Hyperoliidae
+306970893	85417	Gobius niger	black goby	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gobiiformes	Gobiidae
+311171629	9375	Talpa europaea	European mole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Talpidae
+118331899	34816	Morone saxatilis	striped sea-bass	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Moronidae
+104919743	215358	Larimichthys crocea	large yellow croaker	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Sciaenidae
+106848718	9172	Sturnus vulgaris	Common starling	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Sturnidae
+130019128	62283	Sorex fumeus	smoky shrew	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Soricidae
+137195433	8237	Thunnus thynnus	Atlantic bluefin tuna	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Scombriformes	Scombridae
+308156864	443705	Nansenia antarctica		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Argentiniformes	Microstomatidae
+135550603	90313	Oncorhynchus masou masou	cherry salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+100057080	9796	Equus caballus	horse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Perissodactyla	Equidae
+103726779	1026970	Nannospalax galili	Upper Galilee mountains blind mole rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Spalacidae
+132860203	175792	Tachysurus vachellii		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Bagridae
+131410197	77932	Diceros bicornis minor		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Perissodactyla	Rhinocerotidae
+132002924	77151	Mustela nigripes	black-footed ferret	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+136013821	678569	Lathamus discolor	Swift parrot	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+144527890	283036	Sander vitreus	walleye	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Percidae
+306955731	100830	Tetrao urogallus	western capercaillie	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+138527979	8296	Ambystoma mexicanum	axolotl	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Caudata	Ambystomatidae
+101272870	9733	Orcinus orca	killer whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Delphinidae
+111234349	41447	Seriola dumerili	greater amberjack	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Carangiformes	Carangidae
+105813707	379532	Propithecus coquereli	Coquerel's sifaka	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Indriidae
+128473367	233779	Spea bombifrons	plains spadefoot toad	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Pelobatidae
+129368571	188132	Poeciliopsis prolifica	blackstripe livebearer	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+108497459	321398	Lepidothrix coronata	blue-crowned manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+112313044	9430	Desmodus rotundus	common vampire bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Phyllostomidae
+112960560	308060	Apteryx rowi	Okarito brown kiwi	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Apterygiformes	Apterygidae
+121190632	941984	Toxotes jaculatrix	banded archerfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Toxotidae
+309447522	177147	Streptopelia decaocto	Eurasian collared-dove	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Columbiformes	Columbidae
+102400134	89462	Bubalus bubalis	water buffalo	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+131986728	184440	Centropristis striata	black sea bass	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Serranidae
+111577644	80972	Amphiprion ocellaris	clown anemonefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Pomacentridae
+116330222	47969	Oreochromis aureus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+128141427	202280	Harpia harpyja	harpy eagle	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Accipitriformes	Accipitridae
+117955615	417921	Etheostoma cragini	Arkansas darter	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Percidae
+118591031	38674	Onychomys torridus	southern grasshopper mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+137327114	212740	Heptranchias perlo	sharpnose sevengill shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Hexanchiformes	Hexanchidae
+139345152	109706	Chaetodon trifascialis	chevron butterflyfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Chaetodontiformes	Chaetodontidae
+308630751	9997	Spermophilus citellus	European ground squirrel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+118165136	8884	Oxyura jamaicensis	ruddy duck	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+143014506	154954	Genypterus blacodes	pink cusk-eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Ophidiiformes	Ophidiidae
+307076847	185739	Pollachius pollachius	pollack	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Gadiformes	Gadidae
+112610754	9565	Theropithecus gelada	gelada	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+114869635	158456	Betta splendens	Siamese fighting fish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Anabantiformes	Osphronemidae
+133076206	27606	Eubalaena glacialis	North Atlantic right whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Balaenidae
+145372714	223862	Raja brachyura	blonde ray	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Rajiformes	Rajidae
+148319726	642998	Idiotropiscis lumnitzeri	Sydney's pygmy pipehorse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+101918471	8954	Falco peregrinus	peregrine falcon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Falconiformes	Falconidae
+104260269	37040	Gavia stellata	red-throated loon	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Gaviiformes	Gaviidae
+114649880	27687	Erpetoichthys calabaricus	reedfish	PROTEIN_CODING	5925	NCBI Ortholog	Cladistia	Polypteriformes	Polypteridae
+105904470	7950	Clupea harengus	Atlantic herring	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Clupeidae
+109387138	186990	Hipposideros armiger	great roundleaf bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Hipposideridae
+116244252	9054	Phasianus colchicus	ring-necked pheasant	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Galliformes	Phasianidae
+127503257	7959	Ctenopharyngodon idella	grass carp	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Xenocyprididae
+143681308	48850	Tamandua tetradactyla	southern tamandua	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Pilosa	Myrmecophagidae
+308058749	148596	Falco punctatus		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Falconiformes	Falconidae
+308706014	58319	Scardinius erythrophthalmus	rudd	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+114475416	441366	Gouania willdenowi	blunt-snouted clingfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Blenniiformes	Gobiesocidae
+117458662	52239	Pseudochaenichthys georgianus	South Georgia icefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Channichthyidae
+133761653	9983	Lepus europaeus	European hare	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Lagomorpha	Leporidae
+138250462	8319	Pleurodeles waltl	Iberian ribbed newt	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Caudata	Salamandridae
+141127547	8400	Aquarana catesbeiana	American bullfrog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Ranidae
+102016082	34839	Chinchilla lanigera	long-tailed chinchilla	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Chinchillidae
+106953355	48699	Poecilia latipinna	sailfin molly	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+137374343	7792	Heterodontus francisci	horn shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Heterodontiformes	Heterodontidae
+5925	9606	Homo sapiens	human	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hominidae
+108384777	9974	Manis javanica	Malayan pangolin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Pholidota	Manidae
+121476853	494514	Vulpes lagopus	Arctic fox	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+127986424	101364	Carassius gibelio	silver crucian carp	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+128654221	8345	Bombina bombina	fire-bellied toad	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Bombinatoridae
+130574252	175006	Malurus melanocephalus	red-backed fairy wren	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Maluridae
+120802463	8245	Xiphias gladius	swordfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Istiophoriformes	Xiphiidae
+128829331	2991368	Malaclemys terrapin pileata		PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Emydidae
+131369107	337641	Hemibagrus wyckioides		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Siluriformes	Bagridae
+102860946	28737	Elephantulus edwardii	Cape elephant shrew	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Macroscelidea	Macroscelididae
+103549440	9798	Equus przewalskii	Przewalski's horse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Perissodactyla	Equidae
+107112871	146911	Gekko japonicus		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Gekkonidae
+112860822	9696	Puma concolor	puma	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+147133231	1914718	Filicampus tigris		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+147361449	30521	Bos grunniens	domestic yak	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+133019361	27771	Limanda limanda	common dab	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Pleuronectidae
+127588300	109293	Hippocampus zosterae	dwarf seahorse	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+133132428	82655	Conger conger	European conger	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Anguilliformes	Congridae
+142489780	8439	Ascaphus truei	coastal tailed frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Ascaphidae
+136933509	8014	Osmerus mordax	rainbow smelt	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osmeriformes	Osmeridae
+308196149	132585	Anser brachyrhynchus	Pink-footed goose	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+309615554	9768	Balaenoptera borealis	sei whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Balaenopteridae
+138196540	100190	Embiotoca jacksoni	black perch	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Embiotocidae
+143983504	8404	Lithobates pipiens	northern leopard frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Ranidae
+109959496	43700	Monopterus albus	swamp eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Synbranchiformes	Synbranchidae
+110213446	38626	Phascolarctos cinereus	koala	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Diprotodontia	Phascolarctidae
+116439765	1196302	Corvus moneduloides	New Caledonian crow	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Corvidae
+119800094	1047088	Arvicola amphibius	Eurasian water vole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Cricetidae
+101646101	9371	Echinops telfairi	small Madagascar hedgehog	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Afrosoricida	Tenrecidae
+133271397	889875	Pezoporus flaviventris		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+141292181	137080	Garra rufa		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+142959760	65739	Anarhichas minor	spotted wolffish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Anarhichadidae
+100588629	61853	Nomascus leucogenys	northern white-cheeked gibbon	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Hylobatidae
+114888126	40151	Monodon monoceros	narwhal	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Monodontidae
+116743055	42100	Phocoena sinus	vaquita	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Phocoenidae
+136402894	249018	Saccopteryx leptura	lesser sac-winged bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Emballonuridae
+142742469	43563	Rhinoderma darwinii		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Rhinodermatidae
+19645	10090	Mus musculus	house mouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+103289677	29078	Eptesicus fuscus	big brown bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+117705264	61156	Arvicanthis niloticus	Nile rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+119258908	50954	Talpa occidentalis	Iberian mole	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Talpidae
+142428137	94439	Tenrec ecaudatus	tailess tenrec	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Afrosoricida	Tenrecidae
+307260676	146480	Ammodytes marinus	lesser sand-eel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Uranoscopiformes	Ammodytidae
+308218848	232653	Psittacula echo	Mauritius parakeet	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+143411275	76772	Callospermophilus lateralis	golden-mantled ground squirrel	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+144243651	9678	Crocuta crocuta	spotted hyena	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Hyaenidae
+125113602	41426	Phacochoerus africanus	Common warthog	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Suidae
+309715969	286572	Aulonocara stuartgranti	flavescent peacock cichlid	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+116505616	35005	Thamnophis elegans	Western terrestrial garter snake	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Natricidae
+135015287	495146	Pseudophryne corroboree	corroboree frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Myobatrachidae
+310769086	65481	Podarcis filfolensis	Filfola wall lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+119789582	77115	Cyprinodon tularosa		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Cyprinodontidae
+309371851	65482	Podarcis melisellensis		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+306862542	40830	Barbus barbus	barbel	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+311057994	1090481	Gymnoscopelus microlampas	minispotted lanternfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Myctophiformes	Myctophidae
+109265951	9691	Panthera pardus	leopard	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+139418337	490388	Oncorhynchus clarkii lewisi	westslope cutthroat trout	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+141007669	143350	Pagrus major	red seabream	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Spariformes	Sparidae
+103762465	328815	Manacus vitellinus	golden-collared manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+106035039	8845	Anser cygnoides	Swan goose	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+122686524	9860	Cervus elaphus	red deer	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Cervidae
+308327345	443714	Protomyctophum bolini		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Myctophiformes	Myctophidae
+309477727	58325	Leuciscus leuciscus	common dace	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Leuciscidae
+148543266	3041213	Taudactylus pleione	Kroombit tinker frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Myobatrachidae
+135410513	415032	Pseudopipra pipra		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+146624014	163623	Diplotaxodon limnothrissa		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+148066436	34785	Callionymus lyra	dragonet	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Callionymidae
+102267169	72004	Bos mutus	wild yak	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+106902505	198806	Calidris pugnax	ruff	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Scolopacidae
+311510856	27788	Lepidochelys olivacea	Pacific ridley	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Cheloniidae
+118983966	192404	Sturnira hondurensis		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Phyllostomidae
+124487995	137520	Hypomesus transpacificus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osmeriformes	Osmeridae
+111523077	591936	Piliocolobus tephrosceles	Ugandan red Colobus	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+116728394	8084	Xiphophorus hellerii	green swordtail	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+116829358	106734	Chelonoidis abingdonii	Abingdon island giant tortoise	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Testudinidae
+146057593	326986	Crinia signifera		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Myobatrachidae
+107386518	105023	Nothobranchius furzeri	turquoise killifish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Nothobranchiidae
+114792368	299321	Denticeps clupeoides	denticle herring	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Clupeiformes	Denticipitidae
+122933462	30331	Bufo gargarizans	Asiatic toad	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Bufonidae
+308659751	31155	Vipera berus	adder	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Viperidae
+104360771	56313	Tyto alba	common barn owl	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Strigiformes	Tytonidae
+110553592	10047	Meriones unguiculatus	Mongolian gerbil	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+114609840	491861	Grammomys surdaster		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+121163698	130825	Ochotona curzoniae	black-lipped pika	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Lagomorpha	Ochotonidae
+130570003	992332	Triplophysa rosa		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Nemacheilidae
+137424393	7769	Myxine glutinosa	Atlantic hagfish	PROTEIN_CODING	5925	NCBI Ortholog	Myxini	Myxiniformes	Myxinidae
+103111869	9365	Erinaceus europaeus	western European hedgehog	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Erinaceidae
+108248278	37003	Kryptolebias marmoratus	mangrove rivulus	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Rivulidae
+113963388	114329	Neopelma chrysocephalum	saffron-crested tyrant-manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+101517612	9978	Ochotona princeps	American pika	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Lagomorpha	Ochotonidae
+104533923	54374	Mesitornis unicolor	brown roatelo	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Mesitornithiformes	Mesitornithidae
+118390180	8018	Oncorhynchus keta	chum salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+131485781	61452	Neofelis nebulosa	Clouded leopard	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+310956416	94984	Echiichthys vipera	lesser weever	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Trachinidae
+118884336	9771	Balaenoptera musculus	blue whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Balaenopteridae
+120220837	95912	Hyaena hyaena	striped hyena	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Hyaenidae
+125163349	61388	Prionailurus viverrinus	fishing cat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+132477799	48708	Mesoplodon densirostris	Blainville's beaked whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Ziphiidae
+135192477	488313	Pogoniulus pusillus	Red-fronted tinkerbird	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Piciformes	Lybiidae
+146246164	182223	Hypomesus nipponensis	Japanese smelt	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osmeriformes	Osmeridae
+308340575	29065	Martes martes	European pine marten	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Mustelidae
+119941216	9261	Tachyglossus aculeatus	Australian echidna	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Monotremata	Tachyglossidae
+128566344	9470	Nycticebus coucang	slow loris	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Lorisidae
+132117219	217509	Carassius carassius	crucian carp	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+137852691	28680	Anas acuta	northern pintail	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+103475763	8081	Poecilia reticulata	guppy	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+117870967	31138	Trachemys scripta elegans		PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Emydidae
+111838068	1676925	Paramormyrops kingsleyae		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Osteoglossiformes	Mormyridae
+131528756	369639	Onychostoma macrolepis		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cypriniformes	Cyprinidae
+138382728	859984	Eulemur rufifrons	Bennett's brown lemur	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Lemuridae
+310828885	90521	Podarcis gaigeae	Skyros wall lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+311620178	412090	Pipistrellus hanaki	Hanaki's dwarf bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+118251390	8868	Cygnus atratus	black swan	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+140486023	137246	Chiloscyllium punctatum	brownbanded bambooshark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Orectolobiformes	Hemiscylliidae
+308513007	109481	Myotis nattereri	Natterer's bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+147107419	191813	Somniosus microcephalus	Greenland sleeper shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Squaliformes	Somniosidae
+100357431	9986	Oryctolagus cuniculus	rabbit	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Lagomorpha	Leporidae
+308139450	195075	Blennius ocellaris	butterfly blenny	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Blenniiformes	Blenniidae
+115911813	87175	Camarhynchus parvulus		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Thraupidae
+136308706	59482	Saccopteryx bilineata	greater sac-winged bat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Emballonuridae
+308440608	107022	Bucephala clangula	common goldeneye	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+704871	9544	Macaca mulatta	Rhesus monkey	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cercopithecidae
+103145620	48698	Poecilia formosa	Amazon molly	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+132820962	170820	Hemiscyllium ocellatum	epaulette shark	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Orectolobiformes	Hemiscylliidae
+110947003	80966	Acanthochromis polyacanthus	spiny chromis	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri		Pomacentridae
+141564869	9301	Sminthopsis crassicaudata	fat-tailed dunnart	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Dasyuromorphia	Dasyuridae
+101548470	42254	Sorex araneus	European shrew	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Eulipotyphla	Soricidae
+102776329	32507	Neolamprologus brichardi		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+128973493	1002788	Indicator indicator		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Piciformes	Indicatoridae
+139006626	159337	Myotis yumanensis		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Vespertilionidae
+102995201	9755	Physeter macrocephalus	sperm whale	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Physeteridae
+123649357	9447	Lemur catta	Ring-tailed lemur	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Lemuridae
+134547922	208062	Prinia subflava	tawny-flanked prinia	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Cisticolidae
+116782565	296741	Chiroxiphia lanceolata	lance-tailed manakin	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Pipridae
+117468953	40690	Trematomus bernacchii	emerald rockcod	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Nototheniidae
+118691662	84834	Molothrus ater		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Icteridae
+118921908	143292	Manis pentadactyla	Chinese pangolin	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Pholidota	Manidae
+130608046	35540	Pezoporus wallicus	ground parrot	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Psittaciformes	Psittacidae
+119849617	27794	Dermochelys coriacea	leatherback sea turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Dermochelyidae
+134392074	159646	Elgaria multicarinata webbii		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Anguidae
+101480728	106582	Maylandia zebra	zebra mbuna	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+103062466	176946	Python bivittatus	Burmese python	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Pythonidae
+112228649	74940	Oncorhynchus tshawytscha	Chinook salmon	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+121012950	1608482	Herpailurus yagouaroundi	jaguarundi	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+100567638	28377	Anolis carolinensis	green anole	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Anolidae
+113251325	9644	Ursus arctos	brown bear	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Ursidae
+136553449	84833	Molothrus aeneus	bronzed cowbird	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Icteridae
+147043426	161587	Syngnathus leptorhynchus	bay pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+109566987	9915	Bos indicus	zebu cattle	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Bovidae
+122779444	28829	Solea senegalensis	Senegalese sole	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Pleuronectiformes	Soleidae
+134567121	191477	Pelobates fuscus	common spadefoot toad	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Pelobatidae
+100151828	9823	Sus scrofa	pig	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Suidae
+112142671	30732	Oryzias melastigma	Indian medaka	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Beloniformes	Adrianichthyidae
+117538439	8218	Gymnodraco acuticeps		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Bathydraconidae
+121910443	8240	Thunnus maccoyii	southern bluefin tuna	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Scombriformes	Scombridae
+139276288	55135	Pristiophorus japonicus		PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes		Pristiophoridae
+310982946	197941	Clangula hyemalis	long-tailed duck	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+113030500	8154	Astatotilapia calliptera	eastern happy	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cichliformes	Cichlidae
+115510545	61383	Lynx canadensis	Canada lynx	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Felidae
+142291933	238106	Anomaloglossus baeobatrachus		PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Aromobatidae
+114087338	93162	Marmota flaviventris	yellow-bellied marmot	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Sciuridae
+128904457	75485	Rissa tridactyla	black-legged kittiwake	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Laridae
+143816703	490064	Ranitomeya variabilis	Zimmermann's poison frog	PROTEIN_CODING	5925	NCBI Ortholog	Amphibia	Anura	Dendrobatidae
+310658891	65485	Podarcis tiliguerta		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+100477714	9646	Ailuropoda melanoleuca	giant panda	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Ursidae
+106922174	48701	Poecilia mexicana		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Cyprinodontiformes	Poeciliidae
+128748830	270530	Synchiropus splendidus	mandarinfish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Callionymidae
+132393082	79690	Hypanus sabinus	Atlantic stingray	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Myliobatiformes	Dasyatidae
+136144444	9886	Muntiacus reevesi	Reeves' muntjac	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Cervidae
+309538409	140051	Podarcis vaucheri		PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+101930889	8478	Chrysemys picta bellii	western painted turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Emydidae
+119133296	161584	Syngnathus acus	greater pipefish	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Syngnathiformes	Syngnathidae
+135889056	82168	Emys orbicularis	European pond turtle	PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Emydidae
+139537330	8036	Salvelinus alpinus	Arctic char	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Salmoniformes	Salmonidae
+139670080	3385563	Pithys albifrons albifrons		PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Thamnophilidae
+141734220	119627	Larus michahellis	yellow-legged gull	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Charadriiformes	Laridae
+311222370	30387	Netta rufina	red-crested pochard	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
+105855966	30608	Microcebus murinus	gray mouse lemur	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Primates	Cheirogaleidae
+129117674	39638	Agelaius phoeniceus	red-winged blackbird	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Passeriformes	Icteridae
+129516428	34880	Nyctereutes procyonoides	raccoon dog	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Carnivora	Canidae
+137163067	1129001	Emydura macquarii macquarii		PROTEIN_CODING	5925	NCBI Ortholog		Testudines	Chelidae
+138597107	241346	Semicossyphus pulcher		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Labriformes	Labridae
+138814204	94247	Dipodomys merriami	Merriam's kangaroo rat	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Heteromyidae
+103780398	57421	Merops nubicus	carmine bee-eater	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Coraciiformes	Meropidae
+127555178	38775	Antechinus flavipes	yellow-footed antechinus	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Dasyuromorphia	Dasyuridae
+127569887	685728	Pristis pectinata	smalltooth sawfish	PROTEIN_CODING	5925	NCBI Ortholog	Chondrichthyes	Rhinopristiformes	Pristidae
+137899933	412623	Brachionichthys hirsutus		PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Lophiiformes	Brachionichthyidae
+110091007	103695	Pogona vitticeps	central bearded dragon	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Agamidae
+119215275	134920	Pungitius pungitius	ninespine stickleback	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Gasterosteidae
+127691307	10129	Apodemus sylvaticus	European woodmouse	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Rodentia	Muridae
+102893019	9402	Pteropus alecto	black flying fox	PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Chiroptera	Pteropodidae
+125898125	293821	Epinephelus fuscoguttatus	brown-marbled grouper	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Serranidae
+130835618	575201	Hippopotamus amphibius kiboko		PROTEIN_CODING	5925	NCBI Ortholog	Mammalia	Artiodactyla	Hippopotamidae
+128400876	65483	Podarcis raffonei	Aeolian wall lizard	PROTEIN_CODING	5925	NCBI Ortholog	Lepidosauria	Squamata	Lacertidae
+306788338	1091424	Melanostigma gelatinosum	limp eelpout	PROTEIN_CODING	5925	NCBI Ortholog	Actinopteri	Perciformes	Zoarcidae
+309896292	110926	Cygnus columbianus	tundra swan	PROTEIN_CODING	5925	NCBI Ortholog	Aves	Anseriformes	Anatidae
