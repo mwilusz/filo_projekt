@@ -23,15 +23,7 @@ Jeśli dla organizmu dostępnych było kilka izoform, do porównania wybierano n
 
 Wybrane białka znajdują się w pliku **`dane/selected_proteins.faa`**. Kroki pobierania danych, selekcji organizmów i filtrowania izoform opisuje notebook **`kod.ipynb`**.
 
-### 3. Wstępne drzewa i porównanie z E2F
-
-Na podstawie wybranych sekwencji przygotowano wstępne drzewa filogenetyczne RB1. W repozytorium znajdują się drzewa w formatach Newick oraz ich wizualizacje, m.in. drzewa NJ i UPGMA.
-
-Następnie zebrano dane o ortologach **E2F**, aby porównać relacje ewolucyjne tego białka z relacjami dla RB1. Nie wszystkie gatunki miały dostępny anotowany ortolog E2F, dlatego zbiory dla obu białek nie są identyczne.
-
-Pliki wstępnych drzew i ich wizualizacje znajdują się w **`wyniki/drzewa/`**. Przygotowanie danych i opis porównania RB1 z E2F są w **`kod.ipynb`**.
-
-### 4. Wyrównanie sekwencji
+### 3. Wyrównanie sekwencji
 
 Sekwencje RB1 i E2F wyrównano programem MAFFT. Wyrównanie pozwala zestawić odpowiadające sobie pozycje białek oraz uwzględnić podstawienia aminokwasów i luki. Dla analizy kręgowców zastosowano strategię E-INS-i i macierz BLOSUM45; dla wybranych porównań ssaków wykorzystano również BLOSUM80.
 
@@ -42,7 +34,7 @@ Wyrównania znajdują się w katalogu **`wyniki/alignmenty/`**. Są tam pliki RB
 - pliki `*_simple_name*` – wersje z uproszczonymi nazwami;
 - `RB1_alignment.fasta` i `RB1_correctednames.fasta` – dodatkowe pliki wyrównania RB1.
 
-### 5. Rekonstrukcja i prezentacja drzew
+### 4. Rekonstrukcja i prezentacja drzew
 
 Na podstawie wyrównań zrekonstruowano drzewa w IQ-TREE. Zastosowano automatyczny wybór modelu ewolucji oraz ocenę wsparcia rozgałęzień metodami UFBoot i SH-aLRT. Dla RB1 porównano również drzewa uzyskane z modelami Q.MAMMAL+G4 i Q.PFAM+G4.
 
@@ -53,13 +45,13 @@ Wizualizacje drzew pokolorowano według grup taksonomicznych. Dodatkowo część
 
 W drzewach z adnotacjami domen uwzględniono RB_A, RB_B, Rb_C i DUF3452. Informacje o domenach pochodziły z bazy NCBI CDD.
 
-### 6. Analiza konserwatywności sekwencji
+### 5. Analiza konserwatywności sekwencji
 
 Wyrównanie RB1 wykorzystano do wskazania pozycji i regionów o wysokim stopniu zachowania. Analizę przeprowadzono dla całego zbioru, a dokładniejsze porównania wykonano osobno dla naczelnych i płazów. W obrębie naczelnych uwzględniono identyczność aminokwasów oraz occupancy, czyli obecność aminokwasu w danej kolumnie wyrównania.
 
 Wyniki tej części opisano w raporcie projektu. W repozytorium znajdują się sekwencje i wyrównania potrzebne do analizy, natomiast osobne pliki z tabelami lub eksportami z Jalview nie są widoczne w obecnej strukturze repozytorium.
 
-### 7. Porównanie wybranych struktur białka
+### 6. Porównanie wybranych struktur białka
 
 W raporcie porównano przewidywane struktury RB1 pobrane z AlphaFoldDB dla wybranych par gatunków. Struktury zestawiono w PyMOL i opisano za pomocą wartości RMSD.
 
