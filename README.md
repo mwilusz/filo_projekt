@@ -1,6 +1,6 @@
 # Konserwatywność białka RB1 u kręgowców
 
-Projekt poświęcony jest analizie ewolucyjnej białka RB1 u kręgowców. Sprawdzamy, które jego fragmenty są zachowane między gatunkami, jak układają się ich relacje filogenetyczne oraz czy podobny obraz otrzymujemy dla białka E2F, współpracującego z RB1 w regulacji cyklu komórkowego.
+Projekt poświęcony jest analizie ewolucyjnej białka RB1 u kręgowców. Sprawdzono, które jego fragmenty są zachowane między gatunkami, jak układają się ich relacje filogenetyczne oraz czy podobny obraz otrzymujemy dla białka E2F, współpracującego z RB1 w regulacji cyklu komórkowego.
 
 Analiza obejmuje dane o ortologach, wyrównania sekwencji, drzewa filogenetyczne, ocenę konserwatywności aminokwasów oraz porównanie wybranych struktur białka.
 
