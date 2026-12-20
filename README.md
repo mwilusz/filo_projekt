@@ -94,7 +94,7 @@ Wyniki szczegółowe, ilustracje i interpretacja znajdują się w raporcie proje
     │   ├── pliki drzew i raportów IQ-TREE
     │   └── wizualizacje drzew
     ├── eins_trees/
-        └── wizualizacje drzew RB1 i E2F
+    |   └── wizualizacje drzew RB1 i E2F
     └── porownania/
         └── porównania białek RB1 od wybranych par ryb i naczelnych
 ```
